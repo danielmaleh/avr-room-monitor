@@ -1,0 +1,33 @@
+# Atmel Studio
+Debug/
+Release/
+*.atsuo
+*.componentinfo.xml
+*.asmproj.user
+
+# Build outputs
+*.hex
+*.obj
+*.lss
+*.map
+*.eep
+*.elf
+*.tmp
+
+# Backup files
+*.bak
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# AVRDUDE
+*.fuses
+docs/Projet MCU video.mp4
